@@ -375,8 +375,6 @@
   <a href="https://velog.io/@peobae/posts">Velog 기술 블로그</a>
   &nbsp;|&nbsp;
   <a href="https://github.com/tastelessGhoti/tastelessGhoti">GitHub 기술 프로필</a>
-  &nbsp;|&nbsp;
-  <a href="https://gamulgamulgamulchi.tistory.com/">Tistory 기술 기록</a>
 </p>
 
 <p align="center"><a href="mailto:ghoti.park@gmail.com">ghoti.park@gmail.com</a></p>
